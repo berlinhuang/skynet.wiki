@@ -1,1 +1,1 @@
-Berlin's notes about skyent
+© Berlin's notes about skynet
